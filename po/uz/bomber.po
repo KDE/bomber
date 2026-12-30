@@ -124,7 +124,7 @@ msgid ""
 "Welcome to Bomber.\n"
 "Click to start a game"
 msgstr ""
-"Bomberʼga xuş kelibsiz.\n"
+"Bomberga xuş kelibsiz.\n"
 "Öyinni boşlaş uçun bosing"
 
 #: src/bomberwidget.cpp:313
@@ -179,4 +179,4 @@ msgstr "Mehmet Emre"
 #: src/main.cpp:60
 #, kde-format
 msgid "Porting to QGraphicsView."
-msgstr "QGraphicsViewʼga ötkaziş."
+msgstr "QGraphicsViewga ötkaziş."
